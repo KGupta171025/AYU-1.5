@@ -3,6 +3,11 @@ AI Chatbot with Voice, Authentication, and Multiple AI Providers
 Improved version with environment variables and better error handling
 """
 
+import utils.net
+import utils.clients
+import utils.http_session
+import utils.transport
+import utils.session
 import os
 import json
 import asyncio

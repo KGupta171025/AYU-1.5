@@ -1,6 +1,4 @@
 # Environment variables
-.env
-.env.local
 .env.*.local
 
 # Virtual environment
@@ -32,7 +30,6 @@ wheels/
 *.egg
 
 # IDE files
-.vscode/
 .idea/
 *.swp
 *.swo
@@ -49,3 +46,5 @@ logs/
 # Temporary files
 *.tmp
 *.temp
+config.bat
+node_modules
